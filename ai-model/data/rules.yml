@@ -1,0 +1,22 @@
+version: "3.1"
+
+rules:
+  - rule: Greet through dynamic action
+    steps:
+      - intent: greeting
+      - action: action_greeting
+
+  - rule: Give disaster info through dataset-backed action
+    steps:
+      - intent: disaster_info
+      - action: action_disaster_info
+
+  - rule: Emergency guidance through action server
+    steps:
+      - intent: emergency_help
+      - action: action_emergency_help
+
+  - rule: Location awareness through action server
+    steps:
+      - intent: location_query
+      - action: action_location_alert

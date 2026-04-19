@@ -1,0 +1,25 @@
+version: "3.1"
+
+intents:
+  - greeting
+  - disaster_info
+  - emergency_help
+  - location_query
+
+entities:
+  - disaster_type
+  - location
+
+actions:
+  - action_greeting
+  - action_disaster_info
+  - action_emergency_help
+  - action_location_alert
+
+responses:
+  utter_default:
+    - text: "I can help with disaster safety guidance, emergency help, and local awareness alerts. Try asking: flood safety tips."
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

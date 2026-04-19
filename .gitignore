@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Backend local persistence and environment
+backend/data/
+backend/.env
+
+# Rasa generated models and local env
+ai-model/models/
+ai-model/.venv/
+
+# Local runner logs
+.dev-logs/
+
+# Node
+node_modules/
+frontend/dist/
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db

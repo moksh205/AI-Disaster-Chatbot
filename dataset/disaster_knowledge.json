@@ -1,0 +1,52 @@
+{
+  "disasters": {
+    "earthquake": {
+      "displayName": "Earthquake",
+      "causes": ["Movement along tectonic plate boundaries", "Volcanic activity", "Human activity such as mining or reservoir-induced seismicity"],
+      "before": ["Secure heavy furniture, cylinders, and shelves to walls.", "Prepare a go-bag with water, torch, radio, medicines, copies of ID, and power bank.", "Identify safe spots under sturdy furniture and away from windows."],
+      "during": ["Drop to your hands and knees, cover your head and neck, and hold on.", "Stay away from glass, balconies, lifts, and heavy objects.", "If outdoors, move to an open area away from buildings, trees, poles, and wires."],
+      "after": ["Check yourself and others for injuries.", "Turn off gas/electricity if you smell gas or see damaged wiring.", "Expect aftershocks and move carefully to an open safe area."],
+      "safety": ["Do not use elevators.", "Do not stand in doorways unless you know they are strongly reinforced.", "Use SMS or messaging apps to reduce call network load."]
+    },
+    "flood": {
+      "displayName": "Flood",
+      "causes": ["Heavy rainfall and cloudbursts", "River overflow and dam releases", "Urban drainage failure and storm surge"],
+      "before": ["Move documents, medicines, and electronics to a waterproof bag.", "Know the nearest high ground and evacuation route.", "Keep drinking water, dry food, torch, and battery backup ready."],
+      "during": ["Move to higher ground immediately.", "Avoid walking or driving through floodwater.", "Switch off electricity if water is entering your home and it is safe to do so."],
+      "after": ["Avoid contaminated water and report broken power lines.", "Disinfect surfaces and boil water until authorities confirm it is safe.", "Return home only when local officials say it is safe."],
+      "safety": ["Six inches of moving water can knock an adult down.", "Do not touch electrical switches while standing in water.", "Keep children away from drains and fast-moving water."]
+    },
+    "cyclone": {
+      "displayName": "Cyclone",
+      "causes": ["Warm ocean water and low pressure systems", "Moist air rising and rotating due to Earth's rotation", "Favorable atmospheric wind conditions"],
+      "before": ["Charge phones and power banks.", "Secure loose outdoor items and reinforce windows.", "Follow IMD/local authority warnings and evacuation orders."],
+      "during": ["Stay indoors in an inner room away from windows.", "Do not go outside during the calm eye of the cyclone.", "Keep emergency supplies and radio nearby."],
+      "after": ["Watch for fallen wires, damaged trees, and unstable structures.", "Avoid floodwater and debris.", "Help neighbors only when it is safe for you to move."],
+      "safety": ["Evacuate coastal low-lying zones when ordered.", "Keep livestock and pets in protected shelters.", "Do not spread unverified alerts."]
+    },
+    "landslide": {
+      "displayName": "Landslide",
+      "causes": ["Heavy rainfall and soil saturation", "Earthquakes and slope instability", "Deforestation, road cutting, and unsafe construction"],
+      "before": ["Watch for cracks in walls, slopes, roads, and retaining walls.", "Avoid building near steep slopes or drainage paths.", "Plan an evacuation route to stable ground."],
+      "during": ["Move quickly away from the slope or debris path.", "Curl into a tight ball and protect your head if escape is impossible.", "Avoid river valleys that may carry debris flow."],
+      "after": ["Stay away from the slide area because secondary slides are possible.", "Check for injured people only if the area is safe.", "Report damaged roads, pipes, and electric lines."],
+      "safety": ["Listen for unusual rumbling sounds.", "Leave immediately if doors or windows suddenly jam.", "Do not cross active debris flow."]
+    },
+    "heatwave": {
+      "displayName": "Heatwave",
+      "causes": ["Persistent high pressure systems", "Dry hot winds and low humidity", "Urban heat island effect"],
+      "before": ["Store oral rehydration salts and drinking water.", "Plan outdoor work for early morning or evening.", "Check on elderly people, children, and outdoor workers."],
+      "during": ["Drink water frequently even if you are not thirsty.", "Stay in shade or a cool room.", "Wear light, loose cotton clothing and avoid alcohol."],
+      "after": ["Continue hydration and rest.", "Seek medical care if dizziness, confusion, fainting, or high fever occurs.", "Review cooling arrangements for the next hot day."],
+      "safety": ["Heat stroke is a medical emergency.", "Never leave children or pets inside parked vehicles.", "Use ORS for dehydration symptoms."]
+    }
+  },
+  "alerts": [
+    {"id": "delhi-heatwave", "location": "delhi", "severity": "moderate", "type": "heatwave", "headline": "Heatwave watch for Delhi NCR", "details": "Stay hydrated, avoid afternoon outdoor exposure, and check on vulnerable people."},
+    {"id": "mumbai-flood", "location": "mumbai", "severity": "high", "type": "flood", "headline": "Urban flood risk during heavy rain in Mumbai", "details": "Avoid underpasses, coastal edges, and waterlogged roads."},
+    {"id": "chennai-cyclone", "location": "chennai", "severity": "moderate", "type": "cyclone", "headline": "Cyclone preparedness reminder for Chennai coast", "details": "Secure loose outdoor objects and follow local authority bulletins."},
+    {"id": "assam-flood", "location": "assam", "severity": "high", "type": "flood", "headline": "Riverine flood preparedness advisory for Assam", "details": "Keep documents dry, identify high ground, and avoid riverbanks."},
+    {"id": "himachal-landslide", "location": "himachal", "severity": "moderate", "type": "landslide", "headline": "Landslide watch in hilly Himachal routes", "details": "Avoid stopping near steep slopes and report cracks or falling rocks."},
+    {"id": "gujarat-cyclone", "location": "gujarat", "severity": "moderate", "type": "cyclone", "headline": "Coastal cyclone awareness for Gujarat", "details": "Prepare a go-bag and follow coastal evacuation instructions if issued."}
+  ]
+}

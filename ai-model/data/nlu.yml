@@ -1,0 +1,104 @@
+version: "3.1"
+
+nlu:
+  - intent: greeting
+    examples: |
+      - hello
+      - hi
+      - hey
+      - namaste
+      - good morning
+      - can you help me understand disasters
+      - start
+      - who are you
+
+  - intent: disaster_info
+    examples: |
+      - What to do during [earthquake](disaster_type)?
+      - [Flood](disaster_type) safety tips
+      - tell me about [flood](disaster_type)
+      - hey can you tell me about [flood](disaster_type)
+      - can u tell me about [flood](disaster_type)
+      - explain [flood](disaster_type)
+      - information about [flood](disaster_type)
+      - tell me about [earthquake](disaster_type)
+      - tell me about [cyclone](disaster_type)
+      - tell me about [landslide](disaster_type)
+      - tell me about [heatwave](disaster_type)
+      - How to prepare for [cyclone](disaster_type)?
+      - What causes [landslides](disaster_type)?
+      - Tell me [heatwave](disaster_type) precautions
+      - What should I do after a [flood](disaster_type)?
+      - [earthquake](disaster_type) before during after steps
+      - safety measures for [cyclone](disaster_type)
+      - [landslide](disaster_type) warning signs
+      - [flood](disaster_type) causes
+      - bhukamp mein kya karen
+      - baadh se kaise bachen
+
+  - intent: emergency_help
+    examples: |
+      - help
+      - emergency
+      - [earthquake](disaster_type) happening
+      - my house is shaking
+      - building is shaking
+      - ghar hil raha hai
+      - [flood](disaster_type) water entering my house
+      - pani ghar mein bhar raha hai
+      - mere ghar mai pani bhar rha hai
+      - ghar me paani aa raha hai
+      - water is entering my room
+      - my house is flooding
+      - I am trapped
+      - need rescue now
+      - sos
+      - save me
+      - urgent help
+      - bachao
+      - madad chahiye
+
+  - intent: location_query
+    examples: |
+      - Is there any disaster today?
+      - Any alert near me?
+      - [Jhansi](location) weather
+      - [Agra](location) weather
+      - [Delhi](location) weather
+      - [Kashmir](location) weather
+      - Any alert [Kashmir](location)?
+      - Any alert [Agra](location)?
+      - Weather in [Jhansi](location)
+      - Is [Mumbai](location) flooding?
+      - What is the situation in [Delhi](location)?
+      - Any cyclone alert in [Chennai](location)?
+      - alert in [Assam](location)
+      - disaster update for [Himachal](location)
+      - coastal alert in [Gujarat](location)
+      - mere shehar mein koi alert hai
+
+  - synonym: earthquake
+    examples: |
+      - quake
+      - bhukamp
+
+  - synonym: flood
+    examples: |
+      - flooding
+      - baadh
+      - waterlogging
+
+  - synonym: cyclone
+    examples: |
+      - storm
+      - chakravat
+
+  - synonym: heatwave
+    examples: |
+      - heat wave
+      - garmi
+
+  - synonym: landslide
+    examples: |
+      - landslides
+      - mudslide

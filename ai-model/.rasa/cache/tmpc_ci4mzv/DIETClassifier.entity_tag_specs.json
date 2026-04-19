@@ -1,0 +1,28 @@
+[
+  {
+    "tag_name": "entity",
+    "ids_to_tags": {
+      "1": "B-disaster_type",
+      "2": "I-disaster_type",
+      "3": "L-disaster_type",
+      "4": "U-disaster_type",
+      "5": "B-location",
+      "6": "I-location",
+      "7": "L-location",
+      "8": "U-location",
+      "0": "O"
+    },
+    "tags_to_ids": {
+      "B-disaster_type": 1,
+      "I-disaster_type": 2,
+      "L-disaster_type": 3,
+      "U-disaster_type": 4,
+      "B-location": 5,
+      "I-location": 6,
+      "L-location": 7,
+      "U-location": 8,
+      "O": 0
+    },
+    "num_tags": 9
+  }
+]

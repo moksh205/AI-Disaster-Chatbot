@@ -1,0 +1,18 @@
+version: "3.1"
+
+stories:
+  - story: Ask for safety then local alert
+    steps:
+      - intent: greeting
+      - action: action_greeting
+      - intent: disaster_info
+      - action: action_disaster_info
+      - intent: location_query
+      - action: action_location_alert
+
+  - story: Local alert then emergency
+    steps:
+      - intent: location_query
+      - action: action_location_alert
+      - intent: emergency_help
+      - action: action_emergency_help
